@@ -1,6 +1,6 @@
 # [Title of the project]
 
-Pair: [Name 1], [Name 2] (a group of three adds [Name 3]). Topic: [topic]. IIS 2026/27, MEDS, FMUP.
+Author: [Your name]. Topic: [topic]. IIS 2026/27, MEDS, FMUP.
 
 All data are synthetic. They describe no real person.
 
@@ -9,11 +9,11 @@ All data are synthetic. They describe no real person.
 | File or folder | What it is |
 |---|---|
 | `iis-project.Rproj` | The RStudio project. Open it with a double-click |
-| `data/raw/` | The pair dataset and its dictionary. Never change these files |
+| `data/raw/` | Your dataset and its dictionary. Never change these files |
 | `data/processed/` | Clean tables. The scripts write them. Git ignores them |
 | `scripts/` | The R scripts. Their names start with a number: run them in that order |
 | `figures/` | Figures that the scripts save. Git ignores them |
-| `dictionary.csv` | Dictionary of the variables that the pair creates or collects |
+| `dictionary.csv` | Dictionary of the variables that you create or collect |
 | `code-list.csv` | The code list of the case definition (session 4) |
 | `report.qmd` | The report. Render it to HTML and Word |
 | `presentation.qmd` | The slides of the presentation |
@@ -22,7 +22,7 @@ All data are synthetic. They describe no real person.
 | `ai-declaration.md` | Use of AI in the project |
 | `AGENTS.md` | Rules for an AI agent in this repository |
 | `opencode.json` | Permission rules for OpenCode: it asks before each edit and each command, and it cannot push |
-| `CODECHECK.md` | How another pair tests this project |
+| `CODECHECK.md` | How another student tests this project |
 
 ## How to run
 
